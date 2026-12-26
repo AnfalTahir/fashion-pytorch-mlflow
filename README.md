@@ -18,7 +18,7 @@ This project classifies fashion items from images using a PyTorch CNN trained on
 # Install dependencies
 pip install -r requirements.txt
 
-# Training the model
+# Training the ai model
 python train.py --epochs 10 --lr 0.00178 --dropout 0.208 --batch-size 64
 
 # Run Optuna tuning
