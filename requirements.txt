@@ -1,0 +1,7 @@
+torch
+torchvision
+mlflow
+optuna
+streamlit
+pillow
+numpy
