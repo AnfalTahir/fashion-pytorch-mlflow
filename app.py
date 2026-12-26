@@ -15,7 +15,10 @@ st.markdown(
             background: linear-gradient(180deg, #fdf8fb 0%, #f4f7fc 55%, #f6fbf8 100%);
             color: #241d33;
         }
-        h1, h2, h3, label, p, span, small {
+        h1, h2, h3, label,
+        .stApp > div p,
+        .stApp > div span,
+        .stApp > div small {
             color: #241d33 !important;
         }
         [data-testid="stFileUploaderDropzone"] {
@@ -26,10 +29,16 @@ st.markdown(
             background-color: #5b4282 !important;
             color: #ffffff !important;
         }
+        [data-testid="stAlert"],
+        [data-testid="stAlert"] * {
+            color: #f3fff7 !important;
+            font-weight: 600;
+        }
     </style>
     """,
     unsafe_allow_html=True,
 )
+
 
 st.title("Fashion Product Classifier")
 st.write("Single-item recognition with a MobileNetV2 gatekeeper and multi-item outfit detection.")
