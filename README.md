@@ -13,7 +13,7 @@ This project classifies fashion items from images using a PyTorch CNN trained on
 ## Best Results
 - Validation accuracy: **~90.73%** (after data augmentation and Optuna tuning)
 
-## How to Run Locally
+## How to Run Locally on pc
 ```bash
 # Install dependencies
 pip install -r requirements.txt
