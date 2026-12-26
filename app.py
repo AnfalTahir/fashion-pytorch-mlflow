@@ -8,7 +8,6 @@ from model import CLASSES, FashionCNN
 
 st.set_page_config(page_title="Fashion Classifier", layout="centered")
 
-# Pastel UI styling with high-contrast readable text
 st.markdown(
     """
     <style>
@@ -16,81 +15,24 @@ st.markdown(
             background: linear-gradient(180deg, #fdf8fb 0%, #f4f7fc 55%, #f6fbf8 100%);
             color: #241d33;
         }
-        .block-container {
-            padding-top: 2.2rem;
-            padding-bottom: 3rem;
-        }
-        h1, h2, h3 {
-            color: #2d2240 !important;
-            letter-spacing: -0.02em;
-        }
-        label, .stRadio label, .stCheckbox label,
-        [data-testid="stWidgetLabel"] p,
-        [data-testid="stMarkdownContainer"] p,
-        .stRadio div[role="radiogroup"] label span,
-        .stCheckbox label span {
-            color: #2b233a !important;
-            font-weight: 500;
-        }
-        .pastel-hero {
-            background: #ffffff;
-            border: 1px solid #dfd2ee;
-            border-radius: 20px;
-            padding: 1.35rem 1.5rem;
-            margin-bottom: 1.2rem;
-            box-shadow: 0 10px 28px rgba(92, 71, 122, 0.08);
-        }
-        .pastel-pill {
-            display: inline-block;
-            background: #e6d8f7;
-            color: #463166;
-            font-size: 0.82rem;
-            font-weight: 700;
-            padding: 0.25rem 0.75rem;
-            border-radius: 999px;
-            margin-bottom: 0.55rem;
+        h1, h2, h3, label, p, span, small {
+            color: #241d33 !important;
         }
         [data-testid="stFileUploaderDropzone"] {
             background-color: #f6f0fc !important;
             border: 1.5px dashed #9d82c7 !important;
-            border-radius: 16px !important;
-        }
-        [data-testid="stFileUploaderDropzone"] span,
-        [data-testid="stFileUploaderDropzone"] small,
-        [data-testid="stFileUploaderDropzone"] div {
-            color: #3c324d !important;
         }
         [data-testid="stFileUploaderDropzone"] button {
             background-color: #5b4282 !important;
             color: #ffffff !important;
-            border: none !important;
-            border-radius: 10px !important;
-        }
-        [data-testid="stAlert"] {
-            border-radius: 14px !important;
-            border: 1px solid rgba(70, 49, 102, 0.2) !important;
-        }
-        div[data-testid="stImage"] img {
-            border-radius: 14px;
-            box-shadow: 0 6px 18px rgba(45, 34, 64, 0.1);
         }
     </style>
     """,
     unsafe_allow_html=True,
 )
 
-st.markdown(
-    """
-    <div class="pastel-hero">
-        <div class="pastel-pill">PyTorch + MLflow + Optuna</div>
-        <h1 style="margin:0;">Fashion Product Classifier</h1>
-        <p style="margin:0.35rem 0 0; color:#4f4661 !important;">
-            Single-item recognition with a MobileNetV2 gatekeeper and multi-item outfit detection.
-        </p>
-    </div>
-    """,
-    unsafe_allow_html=True,
-)
+st.title("Fashion Product Classifier")
+st.write("Single-item recognition with a MobileNetV2 gatekeeper and multi-item outfit detection.")
 
 FASHION_IMAGENET_KEYWORDS = (
     "backpack", "bag", "purse", "wallet", "briefcase", "duffel", "mailbag",
