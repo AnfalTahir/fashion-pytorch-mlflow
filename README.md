@@ -11,7 +11,7 @@ This project classifies fashion items from images using a PyTorch CNN trained on
   - **Outfit / Multi-Item**: Uses a pretrained Faster R-CNN detector to locate people and accessories (like handbags and backpacks) in full-outfit photos.
 
 ## Best Results
-- Validation accuracy: **~90.73%** (after data augmentation and Optuna tuning)
+- Validation accuracy: **~90.73%** (after data augmentation and Optuna tuning).
 
 ## How to Run Locally on pc
 ```bash
